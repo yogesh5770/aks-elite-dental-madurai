@@ -277,14 +277,14 @@ export const DoctorSpotlight: React.FC<DoctorSpotlightProps> = ({ onOpenAppointm
                       <HeartHandshake className="w-4 h-4 text-emerald-700" />
                       <span>Our Philosophy: Quality Over Quantity</span>
                     </div>
-                    <p className="font-semibold text-emerald-950 italic text-sm">
-                      "At AK’s Elite Dental Clinic and Orthodontic Centre, we believe that dentistry is not about treating more patients in less time; it is about treating every patient with the care and attention they deserve."
+                    <p className="font-semibold text-emerald-950 text-sm leading-relaxed">
+                      At AK’s Elite Dental Clinic and Orthodontic Centre, we believe that choosing the best dental clinic in Madurai is about more than finding a place for dental treatment. It is about receiving the right care, attention, and guidance at every stage of your dental health journey. We focus on treating every patient with the time and attention they deserve rather than prioritising the number of patients treated.
                     </p>
                     <p className="text-xs sm:text-sm text-stone-700 leading-relaxed">
-                      We prioritise thorough diagnosis, personalised treatment planning, high standards of sterilisation and hygiene, quality materials, modern technology, and clear communication at every stage of treatment.
+                      As a patient-focused dental clinic in Madurai, we prioritise thorough diagnosis, personalised treatment planning, high standards of sterilisation and hygiene, quality materials, modern technology, and clear communication throughout every treatment.
                     </p>
                     <p className="text-xs sm:text-sm text-stone-700 leading-relaxed">
-                      We do not believe in compromising treatment quality to compete on price. Instead, we focus on delivering value through expertise, precision, safety, and long-term oral health. Every patient deserves to understand their treatment options, the expected benefits, and the associated costs before making an informed decision.
+                      We do not compromise treatment quality to compete on price. Instead, our approach focuses on delivering value through clinical expertise, precision, safety, and long-term oral health. Whether you need routine dental care or consultation with a dental specialist in Madurai, we ensure that you understand your available treatment options, expected benefits, and associated costs before making an informed decision.
                     </p>
                   </div>
 
@@ -294,11 +294,11 @@ export const DoctorSpotlight: React.FC<DoctorSpotlightProps> = ({ onOpenAppointm
                       <ShieldCheck className="w-4 h-4 text-emerald-600" />
                       <span>Your Smile, Our Priority</span>
                     </div>
-                    <p>
-                      Whether you are considering braces, Invisalign, smile enhancement, or comprehensive dental care for your family, our team is committed to making your dental experience comfortable, transparent, and personalised.
+                    <p className="text-xs sm:text-sm text-stone-700 leading-relaxed">
+                      Whether you are considering braces, Invisalign, smile enhancement, or comprehensive dental care for your family, AK’s Elite Dental Clinic and Orthodontic Centre is committed to providing comfortable, transparent, and personalised dental care. As a multi-speciality dental clinic in Madurai, our team focuses on understanding your individual needs and helping you make informed decisions about your oral health.
                     </p>
-                    <p className="font-medium text-stone-900">
-                      At AK’s Elite Dental Clinic and Orthodontic Centre, we don’t just treat teeth — we care for people, build confidence, and create healthier smiles.
+                    <p className="font-medium text-stone-900 text-xs sm:text-sm leading-relaxed">
+                      If you are looking for a dental hospital in Madurai for orthodontic treatment, smile enhancement, or family dental care, we aim to make every visit a positive and comfortable experience. At AK’s Elite Dental Clinic and Orthodontic Centre, we don't just treat teeth — we care for people, build confidence, and create healthier smiles.
                     </p>
                     <div className="p-3.5 rounded-xl bg-[#0F382C] text-amber-300 font-bold text-center text-xs sm:text-sm tracking-wide">
                       "Your smile, our priority. We brace your teeth with grace."

@@ -81,9 +81,14 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenAppointment }) =
             </h1>
 
             {/* Subheading */}
-            <p className="text-base sm:text-lg text-slate-700 font-sans leading-relaxed max-w-2xl">
-              From instant relief for acute toothaches to lifetime dental implants, 3D invisible aligners, laser gum therapy, and fear-free pediatric dentistry — experience gentle, painless, clinic dental healthcare led by <strong className="text-[#0F382C] font-bold">Dr. Khalidh Khan (BDS, MDS)</strong> and specialist consultants.
-            </p>
+            <div className="space-y-3 max-w-2xl text-slate-700 font-sans leading-relaxed text-sm sm:text-base">
+              <p>
+                From instant relief for acute toothaches to advanced dental implants, 3D invisible aligners, laser gum therapy, and gentle pediatric dentistry, AK’S Elite Dental offers comprehensive dental care for patients of all ages. Recognized as a best dental clinic in Madurai, the clinic provides patient-focused treatments led by <strong className="text-[#0F382C] font-bold">Dr. Khalidh Khan (BDS, MDS)</strong> and a team of specialist consultants.
+              </p>
+              <p className="text-slate-600 text-xs sm:text-sm">
+                Whether you are looking for an experienced dentist, a dental specialist, or a multi-speciality dental clinic in Madurai, our team focuses on comfortable treatment, personalized care, and advanced dental solutions.
+              </p>
+            </div>
 
             {/* 4 Multi-Speciality Pillar Badges */}
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-1">

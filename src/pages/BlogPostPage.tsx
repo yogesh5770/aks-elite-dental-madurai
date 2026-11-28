@@ -1,12 +1,12 @@
 import React from 'react';
 import { useParams, Link, Navigate } from 'react-router-dom';
-import { 
-  Clock, 
-  ArrowLeft, 
-  Calendar, 
-  User, 
-  CheckCircle2, 
-  Share2, 
+import {
+  Clock,
+  ArrowLeft,
+  Calendar,
+  User,
+  CheckCircle2,
+  Share2,
   ArrowRight,
   ShieldCheck,
   Phone,
@@ -147,7 +147,7 @@ export const BlogPostPage: React.FC<BlogPostPageProps> = ({ onOpenAppointment })
 
       {/* 2. Article Body */}
       <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
-        
+
         {/* Key Takeaways Box */}
         <div className="bg-emerald-50/70 border border-emerald-200/90 rounded-2xl p-6 sm:p-8 mb-10 shadow-sm">
           <div className="flex items-center gap-2 mb-4">

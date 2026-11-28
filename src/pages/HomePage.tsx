@@ -62,9 +62,14 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenAppointment }) => {
               <h2 className="text-3xl sm:text-4xl font-extrabold text-[#061D15] tracking-tight font-serif">
                 Specialist Treatments in K.Pudur
               </h2>
-              <p className="mt-2 text-slate-600 max-w-2xl text-sm sm:text-base">
-                From 3D invisible aligners to single-sitting rotary root canals, explore our advanced clinical disciplines led by specialists.
-              </p>
+              <div className="mt-2 text-slate-600 max-w-3xl text-sm sm:text-base space-y-2">
+                <p>
+                  Explore a wide range of advanced dental treatments at AK’s Elite Dental Clinic and Orthodontic Centre, a multi-speciality dental clinic in Madurai offering comprehensive care across different dental disciplines. From digitally planned 3D invisible aligners to advanced rotary root canal treatments, our specialist team focuses on providing personalised dental solutions using modern technology and precise treatment planning.
+                </p>
+                <p className="text-xs sm:text-sm text-slate-500">
+                  Whether you are looking for orthodontic care, restorative dentistry, or specialised dental treatments, our team is committed to supporting your oral health with professional care and attention.
+                </p>
+              </div>
             </div>
             <Link
               to="/orthodontics-madurai/"
@@ -88,9 +93,14 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenAppointment }) => {
                 <h3 className="text-xl font-bold text-slate-900 group-hover:text-emerald-900 transition-colors">
                   3D Clear Aligners & Invisible Braces
                 </h3>
-                <p className="mt-3 text-slate-600 text-sm leading-relaxed">
-                  Digitally planned smile alignment using iTero 3D intraoral scans. Wire-free, removable, and discreet for adults & teens.
-                </p>
+                <div className="mt-3 text-slate-600 text-sm leading-relaxed space-y-2">
+                  <p>
+                    Experience digitally planned smile alignment with advanced 3D iTero intraoral scans at AK’s Elite Dental Clinic and Orthodontic Centre. Our clear aligner treatments offer a wire-free, removable, and discreet alternative to traditional braces for adults and teens looking to improve their smiles.
+                  </p>
+                  <p className="text-xs text-slate-500">
+                    If you are exploring orthodontic treatment at a dental clinic in Madurai, our team provides personalised guidance to help you understand your smile alignment options and choose a treatment plan suited to your dental needs.
+                  </p>
+                </div>
               </div>
               <div className="mt-6 pt-5 border-t border-slate-100 flex items-center justify-between">
                 <span className="text-xs font-semibold text-emerald-800">iTero 3D Scanned</span>
@@ -115,9 +125,14 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenAppointment }) => {
                 <h3 className="text-xl font-bold text-slate-900 group-hover:text-emerald-900 transition-colors">
                   Single-Sitting Root Canal (RCT)
                 </h3>
-                <p className="mt-3 text-slate-600 text-sm leading-relaxed">
-                  Endodontic microscope and rotary technology eliminate toothache in a single gentle sitting, sealed with long-lasting ceramic crowns.
-                </p>
+                <div className="mt-3 text-slate-600 text-sm leading-relaxed space-y-2">
+                  <p>
+                    At AK’s Elite Dental Clinic and Orthodontic Centre, we use advanced endodontic microscopes and rotary technology to provide precise root canal treatment with a focus on patient comfort. Our approach aims to relieve tooth pain while preserving natural teeth whenever possible. Depending on individual dental needs, treatment may be completed in a single sitting and restored with durable ceramic crowns for long-term protection.
+                  </p>
+                  <p className="text-xs text-slate-500">
+                    If you are looking for a dental specialist in Madurai for root canal treatment, our team focuses on accurate diagnosis, modern techniques, and personalised dental care.
+                  </p>
+                </div>
               </div>
               <div className="mt-6 pt-5 border-t border-slate-100 flex items-center justify-between">
                 <span className="text-xs font-semibold text-amber-800">Single Visit Relief</span>
@@ -142,9 +157,14 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenAppointment }) => {
                 <h3 className="text-xl font-bold text-slate-900 group-hover:text-emerald-900 transition-colors">
                   Titanium Dental Implants
                 </h3>
-                <p className="mt-3 text-slate-600 text-sm leading-relaxed">
-                  Permanent biological tooth replacement with biocompatible titanium implants, restoring full chewing power and natural aesthetics.
-                </p>
+                <div className="mt-3 text-slate-600 text-sm leading-relaxed space-y-2">
+                  <p>
+                    Restore your smile and chewing function with advanced dental implant solutions at AK’s Elite Dental Clinic and Orthodontic Centre. Our dental implant treatments use biocompatible titanium implants to replace missing teeth, helping restore chewing ability, support oral function, and achieve natural-looking aesthetics.
+                  </p>
+                  <p className="text-xs text-slate-500">
+                    If you are searching for a dental hospital in Madurai for dental implants or comprehensive tooth replacement, our team provides personalised treatment planning based on your oral health, bone condition, and individual dental needs.
+                  </p>
+                </div>
               </div>
               <div className="mt-6 pt-5 border-t border-slate-100 flex items-center justify-between">
                 <span className="text-xs font-semibold text-emerald-800">Lifetime Stability</span>
