@@ -18,9 +18,10 @@ import { CLINIC_DATA } from '../../data/clinicData';
 
 interface DoctorSpotlightProps {
   onOpenAppointment: (doctorName?: string) => void;
+  variant?: 'home' | 'about';
 }
 
-export const DoctorSpotlight: React.FC<DoctorSpotlightProps> = ({ onOpenAppointment }) => {
+export const DoctorSpotlight: React.FC<DoctorSpotlightProps> = ({ onOpenAppointment, variant = 'home' }) => {
   const doc = CLINIC_DATA.doctor;
   const [isExpanded, setIsExpanded] = useState(false);
 
@@ -237,10 +238,13 @@ export const DoctorSpotlight: React.FC<DoctorSpotlightProps> = ({ onOpenAppointm
                       At AK’s Elite Dental Clinic and Orthodontic Centre, we believe every smile deserves expert care, personalised attention, and uncompromising quality.
                     </p>
                     <p>
-                      I am <strong className="text-stone-900 font-semibold">Dr. Khalidh Khan, MDS</strong>, a specialist in Orthodontics and Dentofacial Orthopaedics, with my BDS and MDS qualifications from <strong className="text-stone-900 font-semibold">Rajiv Gandhi University of Health Sciences (RGUHS), Bengaluru, Karnataka</strong>. I completed my BDS in 2014 and MDS in 2018 and bring over 9 years of private clinical practice experience, along with extensive experience across various areas of dentistry.
+                      I am <strong className="text-stone-900 font-semibold">Dr. Khalidh Khan, MDS</strong>, an experienced <strong className="text-stone-900 font-semibold">dental specialist in Madurai</strong>, specialising in Orthodontics and Dentofacial Orthopaedics. I completed my Bachelor of Dental Surgery (BDS) in 2014 and Master of Dental Surgery (MDS) in 2018 from <strong className="text-stone-900 font-semibold">Rajiv Gandhi University of Health Sciences (RGUHS), Bengaluru, Karnataka</strong>. With over 9 years of private clinical practice experience, I have developed expertise across various areas of dentistry, with a specialised focus on orthodontic treatments.
                     </p>
                     <p>
-                      As the CEO of AK’s Elite Dental Clinic and Orthodontic Centre and a Senior Consultant at multiple hospitals and clinics, my approach combines specialist expertise, modern dental technology, and a patient-first philosophy.
+                      As the CEO of AK’s Elite Dental Clinic and Orthodontic Centre and a Senior Consultant at multiple hospitals and clinics, I combine specialist clinical knowledge, modern dental technology, and a patient-first approach to dental care. My goal is to provide personalised treatment solutions that address each patient's dental needs while prioritising comfort, precision, and long-term oral health.
+                    </p>
+                    <p>
+                      With my MDS qualification in Orthodontics and Dentofacial Orthopaedics, I also provide specialist orthodontic care for patients seeking an <strong className="text-stone-900 font-semibold">MDS orthodontist in Madurai</strong>, focusing on personalised treatment planning and improved dental alignment.
                     </p>
                     <div className="p-3.5 bg-emerald-50/80 rounded-xl border border-emerald-200/80 text-emerald-950 font-medium text-xs sm:text-sm">
                       Over the course of my clinical practice, I have treated <strong className="font-bold text-emerald-900">25,000+ patients</strong>, managed <strong className="font-bold text-emerald-900">10,000+ orthodontic braces cases</strong>, and provided <strong className="font-bold text-emerald-900">1,000+ clear aligner cases</strong>, including Invisalign treatments.
@@ -254,7 +258,10 @@ export const DoctorSpotlight: React.FC<DoctorSpotlightProps> = ({ onOpenAppointm
                       <span>Our Expertise</span>
                     </div>
                     <p>
-                      My clinical expertise includes orthodontic braces, Invisalign and clear aligner treatments, smile designing, correction of irregular teeth and bite problems, and the assessment and management of jaw growth and development. Our clinic also provides comprehensive dental care, including preventive dentistry, restorative treatments, root canal treatment, replacement of missing teeth, and other essential dental services.
+                      My clinical expertise includes orthodontic braces, Invisalign, clear aligner treatments, smile designing, correction of irregular teeth, and management of bite-related problems. I also specialise in assessing and managing jaw growth and development, helping patients achieve better dental alignment and balanced facial aesthetics. As an <strong className="text-stone-900 font-semibold">orthodontic specialist in Madurai</strong>, I focus on personalised treatment planning based on each patient's dental structure, age, and orthodontic needs.
+                    </p>
+                    <p>
+                      At AK’s Elite Dental Clinic and Orthodontic Centre, we also provide comprehensive dental care covering preventive dentistry, restorative treatments, root canal treatment, replacement of missing teeth, and other essential dental services. Whether you are looking for an experienced dentist in K.Pudur, Madurai, for general dental care or an orthodontist in Madurai for specialised teeth alignment, our clinic aims to provide appropriate treatment solutions under professional guidance.
                     </p>
                     <p className="text-stone-900 font-medium italic">
                       Our goal is to help patients achieve healthier teeth, better oral function, and confident smiles through appropriate, individually planned treatment.
@@ -277,15 +284,31 @@ export const DoctorSpotlight: React.FC<DoctorSpotlightProps> = ({ onOpenAppointm
                       <HeartHandshake className="w-4 h-4 text-emerald-700" />
                       <span>Our Philosophy: Quality Over Quantity</span>
                     </div>
-                    <p className="font-semibold text-emerald-950 text-sm leading-relaxed">
-                      At AK’s Elite Dental Clinic and Orthodontic Centre, we believe that choosing the best dental clinic in Madurai is about more than finding a place for dental treatment. It is about receiving the right care, attention, and guidance at every stage of your dental health journey. We focus on treating every patient with the time and attention they deserve rather than prioritising the number of patients treated.
-                    </p>
-                    <p className="text-xs sm:text-sm text-stone-700 leading-relaxed">
-                      As a patient-focused dental clinic in Madurai, we prioritise thorough diagnosis, personalised treatment planning, high standards of sterilisation and hygiene, quality materials, modern technology, and clear communication throughout every treatment.
-                    </p>
-                    <p className="text-xs sm:text-sm text-stone-700 leading-relaxed">
-                      We do not compromise treatment quality to compete on price. Instead, our approach focuses on delivering value through clinical expertise, precision, safety, and long-term oral health. Whether you need routine dental care or consultation with a dental specialist in Madurai, we ensure that you understand your available treatment options, expected benefits, and associated costs before making an informed decision.
-                    </p>
+                    {variant === 'about' ? (
+                      <>
+                        <p className="text-xs sm:text-sm text-stone-700 leading-relaxed">
+                          At AK’s Elite Dental Clinic and Orthodontic Centre, we prioritise accurate diagnosis, personalised treatment planning, high standards of sterilisation and hygiene, quality dental materials, modern technology, and clear communication at every stage of treatment. Our approach is guided by experienced dental professionals who focus on providing safe, precise, and patient-centred dental care.
+                        </p>
+                        <p className="text-xs sm:text-sm text-stone-700 leading-relaxed">
+                          As a dental specialist in Madurai, we believe that quality dental treatment should never be compromised to compete on price. Instead, we focus on delivering value through clinical expertise, treatment precision, patient safety, and long-term oral health.
+                        </p>
+                        <p className="text-xs sm:text-sm text-stone-700 leading-relaxed">
+                          Whether you consult a dentist in Madurai for routine dental care or seek guidance from an orthodontic specialist in Madurai, we ensure that you understand your treatment options, expected benefits, and associated costs before making an informed decision. Our goal is to help every patient choose the right treatment with confidence and clarity.
+                        </p>
+                      </>
+                    ) : (
+                      <>
+                        <p className="font-semibold text-emerald-950 text-sm leading-relaxed">
+                          At AK’s Elite Dental Clinic and Orthodontic Centre, we believe that choosing the best dental clinic in Madurai is about more than finding a place for dental treatment. It is about receiving the right care, attention, and guidance at every stage of your dental health journey. We focus on treating every patient with the time and attention they deserve rather than prioritising the number of patients treated.
+                        </p>
+                        <p className="text-xs sm:text-sm text-stone-700 leading-relaxed">
+                          As a patient-focused dental clinic in Madurai, we prioritise thorough diagnosis, personalised treatment planning, high standards of sterilisation and hygiene, quality materials, modern technology, and clear communication throughout every treatment.
+                        </p>
+                        <p className="text-xs sm:text-sm text-stone-700 leading-relaxed">
+                          We do not compromise treatment quality to compete on price. Instead, our approach focuses on delivering value through clinical expertise, precision, safety, and long-term oral health. Whether you need routine dental care or consultation with a dental specialist in Madurai, we ensure that you understand your available treatment options, expected benefits, and associated costs before making an informed decision.
+                        </p>
+                      </>
+                    )}
                   </div>
 
                   {/* Section: Your Smile, Our Priority */}

@@ -39,9 +39,14 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenAppointment }) => {
             <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight font-serif text-white">
               Meet Dr. Khalidh Khan (MDS) & Clinical Team
             </h1>
-            <p className="mt-4 text-emerald-100/90 text-sm sm:text-base leading-relaxed">
-              Committed to ethical, pain-free, and digitally accurate dental care in K.Pudur, Madurai. Equipped with the latest iTero 3D intraoral scanner and international sterilization standards.
-            </p>
+            <div className="mt-4 text-emerald-100/90 text-sm sm:text-base leading-relaxed space-y-3">
+              <p>
+                At AK’s Elite Dental Clinic and Orthodontic Centre, we are committed to providing ethical, comfortable, and digitally precise dental care in K.Pudur, Madurai. Led by experienced dental professionals, our clinic focuses on personalised treatment, patient comfort, and accurate diagnosis to support every patient's oral health needs.
+              </p>
+              <p className="text-emerald-100/80 text-xs sm:text-sm">
+                As a dental specialist in Madurai, our approach combines modern dental technology, including the iTero 3D intraoral scanner, with high standards of sterilisation and hygiene. We aim to make every dental visit comfortable while maintaining precision and safety throughout the treatment process.
+              </p>
+            </div>
           </div>
         </div>
 
@@ -51,7 +56,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenAppointment }) => {
 
       {/* 2. Doctor Spotlight Component */}
       <section className="py-8">
-        <DoctorSpotlight onOpenAppointment={onOpenAppointment} />
+        <DoctorSpotlight onOpenAppointment={onOpenAppointment} variant="about" />
       </section>
 
       {/* 3. About Clinic & Hospital-grade Sterilization Protocols */}

@@ -35,9 +35,14 @@ export const ContactPage: React.FC = () => {
             <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight font-serif text-white">
               Clinic Location & Appointments
             </h1>
-            <p className="mt-4 text-emerald-100/90 text-sm sm:text-base leading-relaxed">
-              Conveniently located in Alagar Complex, 5th Meenakshi Amman Nagar Main Road, Suriya Nagar Extn, near Surya Nagar MedPlus, K.Pudur, Madurai.
-            </p>
+            <div className="mt-4 text-emerald-100/90 text-sm sm:text-base leading-relaxed space-y-3">
+              <p>
+                AK’s Elite Dental Clinic and Orthodontic Centre is conveniently located at Alagar Complex, 5th Meenakshi Amman Nagar Main Road, Suriya Nagar Extension, near Surya Nagar MedPlus, K.Pudur, Madurai. Our accessible location makes us a convenient choice for patients looking for a <strong className="text-white font-semibold">dental clinic in K.Pudur, Madurai</strong>, or a dentist near Surya Nagar Madurai.
+              </p>
+              <p className="text-emerald-100/80 text-xs sm:text-sm">
+                If you are searching for a dental clinic in Madurai near me, our clinic provides access to comprehensive dental care and specialist consultations in the K.Pudur area.
+              </p>
+            </div>
           </div>
         </div>
 
