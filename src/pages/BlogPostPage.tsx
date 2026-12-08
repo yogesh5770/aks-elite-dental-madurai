@@ -214,7 +214,7 @@ export const BlogPostPage: React.FC<BlogPostPageProps> = ({ onOpenAppointment })
               </p>
             </div>
             <Link
-              to={SERVICE_LOCATION_URL_MAP[relatedService.slug] || `/services/${relatedService.slug}`}
+              to={SERVICE_LOCATION_URL_MAP[relatedService.slug] || '/orthodontics-madurai/'}
               className="px-5 py-2.5 bg-amber-400 text-emerald-950 text-xs font-bold rounded-xl hover:bg-amber-300 transition-colors shrink-0 flex items-center gap-1.5"
             >
               <span>View {relatedService.shortTitle}</span>

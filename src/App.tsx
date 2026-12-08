@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate, useParams } from 'react-router-dom';
 import { Navbar } from './components/common/Navbar';
 import { Footer } from './components/common/Footer';
 import { MobileStickyBar } from './components/common/MobileStickyBar';
@@ -14,6 +14,24 @@ import { BlogPostPage } from './pages/BlogPostPage';
 import { AboutPage } from './pages/AboutPage';
 import { GalleryPage } from './pages/GalleryPage';
 import { ContactPage } from './pages/ContactPage';
+
+const LEGACY_SERVICE_REDIRECT_MAP: Record<string, string> = {
+  'orthodontics': '/orthodontics-madurai/',
+  'general-dentistry': '/general-dentistry-madurai/',
+  'endodontics': '/root-canal-treatment-madurai/',
+  'prosthodontics': '/prosthodontics-madurai/',
+  'cosmetic-dentistry': '/cosmetic-dentistry-madurai/',
+  'preventive-dentistry': '/preventive-dentistry-madurai/',
+  'oral-maxillofacial-surgery': '/oral-maxillofacial-surgery-madurai/',
+  'periodontics': '/periodontics-madurai/',
+  'pediatric-dentistry': '/pediatric-dentistry-madurai/',
+};
+
+const LegacyServiceRedirect: React.FC = () => {
+  const { slug } = useParams<{ slug: string }>();
+  const target = (slug && LEGACY_SERVICE_REDIRECT_MAP[slug]) || '/orthodontics-madurai/';
+  return <Navigate to={target} replace />;
+};
 
 export const App: React.FC = () => {
   const [modalOpen, setModalOpen] = useState(false);
@@ -64,7 +82,8 @@ export const App: React.FC = () => {
             <Route path="/speciality/" element={<Navigate to="/orthodontics-madurai/" replace />} />
             <Route path="/specialities" element={<Navigate to="/orthodontics-madurai/" replace />} />
             <Route path="/specialities/" element={<Navigate to="/orthodontics-madurai/" replace />} />
-            <Route path="/services/:slug" element={<ServiceDetailPage onOpenAppointment={handleOpenAppointment} />} />
+            <Route path="/services/:slug" element={<LegacyServiceRedirect />} />
+            <Route path="/services/:slug/" element={<LegacyServiceRedirect />} />
             <Route path="/blog" element={<BlogPage onOpenAppointment={handleOpenAppointment} />} />
             <Route path="/blog/dental-implants-full-mouth-restoration-guide" element={<Navigate to="/blog/full-mouth-dental-implants-madurai/" replace />} />
             <Route path="/blog/dental-implants-full-mouth-restoration-guide/" element={<Navigate to="/blog/full-mouth-dental-implants-madurai/" replace />} />

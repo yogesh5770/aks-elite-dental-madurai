@@ -120,72 +120,7 @@ const pages = [
     ogImage: 'https://www.aksdentalclinic.in/og/periodontics-og.jpg',
   },
 
-  // 3. Fallback Hierarchical Clinical Specialty Pages (/services/*)
-  {
-    targetFile: 'services/orthodontics.html',
-    canonical: 'https://www.aksdentalclinic.in/services/orthodontics',
-    title: "Orthodontist & Braces in Madurai | AK'S Elite Dental",
-    description: "Top orthodontist in Madurai by Dr. Khalidh Khan (MDS). Metal, ceramic, Damon braces & certified Invisalign clear aligners: +91 95387 23872.",
-    ogImage: 'https://www.aksdentalclinic.in/og/orthodontics-og.jpg',
-  },
-  {
-    targetFile: 'services/general-dentistry.html',
-    canonical: 'https://www.aksdentalclinic.in/services/general-dentistry',
-    title: "General Dental Clinic in Madurai | AK'S Elite Dental",
-    description: "Gentle family dental care in K.Pudur, Madurai: ultrasonic teeth scaling, tooth-colored composite fillings & painless extractions: 95387 23872.",
-    ogImage: 'https://www.aksdentalclinic.in/og/general-dentistry-og.jpg',
-  },
-  {
-    targetFile: 'services/endodontics.html',
-    canonical: 'https://www.aksdentalclinic.in/services/endodontics',
-    title: "Root Canal Treatment (RCT) in Madurai | AK'S Dental",
-    description: "Single-sitting painless root canal in Madurai by endodontic specialists. Rotary motorized cleaning & unbreakable Zirconia crowns: 95387 23872.",
-    ogImage: 'https://www.aksdentalclinic.in/og/endodontics-og.jpg',
-  },
-  {
-    targetFile: 'services/prosthodontics.html',
-    canonical: 'https://www.aksdentalclinic.in/services/prosthodontics',
-    title: "Dental Implants & Crowns in Madurai | AK'S Dental",
-    description: "Permanent dental implants & full mouth implants in Madurai. Ceramic & Zirconia crowns, bridges and flexible dentures: +91 95387 23872.",
-    ogImage: 'https://www.aksdentalclinic.in/og/prosthodontics-og.jpg',
-  },
-  {
-    targetFile: 'services/cosmetic-dentistry.html',
-    canonical: 'https://www.aksdentalclinic.in/services/cosmetic-dentistry',
-    title: "Cosmetic Dentistry & Veneers in Madurai | AK'S Dental",
-    description: "Transform your smile in Madurai: porcelain veneers, digital smile designing (DSD) & 1-hour laser teeth whitening: +91 95387 23872.",
-    ogImage: 'https://www.aksdentalclinic.in/og/cosmetic-dentistry-og.jpg',
-  },
-  {
-    targetFile: 'services/preventive-dentistry.html',
-    canonical: 'https://www.aksdentalclinic.in/services/preventive-dentistry',
-    title: "Preventive Dental Care in Madurai | AK'S Elite Dental",
-    description: "Stop cavities before they start in Madurai: fluoride application, pit & fissure sealants and routine preventive dental checkups: 95387 23872.",
-    ogImage: 'https://www.aksdentalclinic.in/og/preventive-dentistry-og.jpg',
-  },
-  {
-    targetFile: 'services/oral-maxillofacial-surgery.html',
-    canonical: 'https://www.aksdentalclinic.in/services/oral-maxillofacial-surgery',
-    title: "Wisdom Tooth Surgery in Madurai | AK'S Elite Dental",
-    description: "Painless wisdom tooth removal & maxillofacial trauma surgery in Madurai. 3D scan diagnosis & safe sterile operatory: +91 95387 23872.",
-    ogImage: 'https://www.aksdentalclinic.in/og/oral-surgery-og.jpg',
-  },
-  {
-    targetFile: 'services/periodontics.html',
-    canonical: 'https://www.aksdentalclinic.in/services/periodontics',
-    title: "Gum Disease Treatment & Surgery in Madurai | AK'S",
-    description: "Specialist gum care in Madurai: bleeding gums therapy, deep pocket scaling, flap surgery & bone grafting for loose teeth: 95387 23872.",
-    ogImage: 'https://www.aksdentalclinic.in/og/periodontics-og.jpg',
-  },
-  {
-    targetFile: 'services/pediatric-dentistry.html',
-    canonical: 'https://www.aksdentalclinic.in/services/pediatric-dentistry',
-    title: "Pediatric Dentist & Kids Dental Clinic in Madurai | AK'S",
-    description: "Gentle children's dental care in Madurai: milk tooth pulpotomy, kids' cavity fillings, habit-breaking appliances & sealants: 95387 23872.",
-    ogImage: 'https://www.aksdentalclinic.in/og/pediatric-dentistry-og.jpg',
-  },
-
-  // 4. Blog Posts
+  // 3. Blog Posts
   {
     targetFile: 'blog/clear-aligners-vs-metal-braces-cost-madurai.html',
     canonical: 'https://www.aksdentalclinic.in/blog/clear-aligners-vs-metal-braces-cost-madurai',
