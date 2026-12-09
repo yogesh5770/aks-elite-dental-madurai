@@ -21,7 +21,7 @@ const pages = [
     targetFile: 'about.html',
     canonical: 'https://www.aksdentalclinic.in/about',
     title: "About Dr. Khalidh Khan | Dental Specialist in Madurai",
-    description: "Meet Dr. Khalidh Khan, BDS, MDS Orthodontics at AK’s Elite Dental in K.Pudur, Madurai. Learn about his qualifications, clinical focus and dental care approach.",
+    description: "Meet the best dental specialist in Madurai, Dr. Khalidh Khan (BDS, MDS Orthodontics), at AK’s Elite Dental in K.Pudur.",
     ogImage: 'https://www.aksdentalclinic.in/og/about-og.jpg',
   },
   {
