@@ -16,7 +16,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenAppointment }) => {
       {/* 0. Page-Specific SEO Metadata (Rank #1 Keyword Mapped - Under 70 chars title & Under 150 chars description) */}
       <SEO
         title="About Dr. Khalidh Khan | Dental Specialist in Madurai"
-        description="Meet Dr. Khalidh Khan, BDS, MDS Orthodontics at AK’s Elite Dental in K.Pudur, Madurai."
+        description="Meet Dr. Khalidh Khan, BDS, MDS Orthodontics at AK’s Elite Dental in K.Pudur, Madurai. Learn about his qualifications, clinical focus and dental care approach."
         canonical="https://www.aksdentalclinic.in/about"
         ogImage="https://www.aksdentalclinic.in/og/about-og.jpg"
       />

@@ -17,7 +17,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenAppointment }) => {
     <div className="w-full">
       {/* 0. Page-Specific SEO Metadata (Rank #1 Keyword Mapped - Under 70 chars title & Under 150 chars description) */}
       <SEO
-        title="Best Dental Clinic & Hospital in Madurai | AK'S Elite Dental"
+        title="Best Dental Clinic in Madurai | AK’s Elite Dental"
         description="Looking for the best dental clinic in Madurai? Visit AK’s Elite Dental in K.Pudur for braces, implants, aligners and dental care."
         canonical="https://www.aksdentalclinic.in/"
         ogImage="https://www.aksdentalclinic.in/og/home-og.jpg"

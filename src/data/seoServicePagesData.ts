@@ -147,7 +147,7 @@ export const SEO_SERVICE_PAGES: Record<string, SEOServicePageData> = {
       "tooth decay treatment",
       "simple tooth removal"
     ],
-    "metaTitle": "General Dentistry in Madurai | AKS Dental",
+    "metaTitle": "General Dentistry in Madurai | AK's Elite Dental Clinic",
     "metaDescription": "Get general dentistry in Madurai, including dental check-ups, teeth cleaning, fillings and tooth extractions at AK’s Elite Dental.",
     "h1": "General Dentistry in Madurai",
     "badge": "Comprehensive Primary Care",
@@ -429,7 +429,7 @@ export const SEO_SERVICE_PAGES: Record<string, SEOServicePageData> = {
       "cosmetic dental treatment",
       "natural-looking smile"
     ],
-    "metaTitle": "Cosmetic Dentistry in Madurai | AKS Dental",
+    "metaTitle": "Cosmetic Dentistry in Madurai | AK's Elite Dental Clinic",
     "metaDescription": "Explore cosmetic dentistry in Madurai, including teeth whitening, veneers and smile designing for a confident, brighter smile.",
     "h1": "Cosmetic Dentistry in Madurai",
     "badge": "Aesthetic Smile Makeovers",
@@ -525,7 +525,7 @@ export const SEO_SERVICE_PAGES: Record<string, SEOServicePageData> = {
       "children's dental prevention",
       "early detection of dental problems"
     ],
-    "metaTitle": "Preventive Dentistry in Madurai | AKS Dental",
+    "metaTitle": "Preventive Dentistry in Madurai | AK's Elite Dental",
     "metaDescription": "Get preventive dentistry in Madurai with routine check-ups, fluoride treatment and dental sealants to help protect your oral health.",
     "h1": "Preventive Dentistry in Madurai",
     "badge": "Proactive Health & Prevention",
@@ -616,7 +616,7 @@ export const SEO_SERVICE_PAGES: Record<string, SEOServicePageData> = {
       "oral and facial surgery consultation",
       "post-operative care"
     ],
-    "metaTitle": "Oral & Maxillofacial Surgery in Madurai | AKS",
+    "metaTitle": "Oral and Maxillofacial Surgery in Madurai | AK's Dental",
     "metaDescription": "Get oral and maxillofacial surgery in Madurai for impacted wisdom teeth, surgical treatment and selected oral or facial conditions.",
     "h1": "Oral & Maxillofacial Surgery in Madurai",
     "badge": "Specialist Surgical Facility",
@@ -713,7 +713,7 @@ export const SEO_SERVICE_PAGES: Record<string, SEOServicePageData> = {
       "preventive care for kids",
       "children's oral hygiene"
     ],
-    "metaTitle": "Pediatric Dentist in Madurai | AKS Dental",
+    "metaTitle": "Pediatric Dentist in Madurai | AK's Elite Dental Care",
     "metaDescription": "Children's dental care in Madurai, including dental check-ups, kids' teeth fillings and pulpotomy when clinically indicated.",
     "h1": "Pediatric Dentistry in Madurai",
     "badge": "Child-Friendly Dentistry",

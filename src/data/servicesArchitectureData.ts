@@ -985,7 +985,7 @@ export const BLOG_POSTS_DATA: BlogPost[] = [
   {
     slug: 'clear-aligners-vs-metal-braces-cost-madurai',
     title: 'Clear Aligners vs Metal Braces: Cost, Timeline & Results in Madurai',
-    seoTitle: 'Clear Aligners vs Metal Braces Cost in Madurai',
+    seoTitle: 'Clear Aligners vs Metal Braces in Madurai | Cost & Benefits',
     seoDescription: 'Compare teeth braces cost in Madurai, including metal braces and clear aligners. Explore treatment options and cost factors.',
     category: 'Orthodontics',
     readTime: '5 min read',
@@ -1010,7 +1010,7 @@ export const BLOG_POSTS_DATA: BlogPost[] = [
   {
     slug: 'single-sitting-root-canal-pain-relief-facts',
     title: 'Single-Sitting Root Canal: Is It Really Painless? Everything You Need to Know',
-    seoTitle: 'Single-Sitting Root Canal Treatment: Pain & Facts',
+    seoTitle: 'Single-Sitting Root Canal in Madurai | Pain & Recovery',
     seoDescription: 'Learn about root canal treatment in Madurai, including single-sitting procedures, recovery and when multiple visits may be needed.',
     category: 'Endodontics',
     readTime: '4 min read',
@@ -1061,7 +1061,7 @@ export const BLOG_POSTS_DATA: BlogPost[] = [
   {
     slug: 'parents-guide-child-milk-teeth-care',
     title: 'Why Milk Teeth Matter: Complete Pediatric Dental Care Guide for Parents',
-    seoTitle: 'Pediatric Dentist in Madurai | Milk Teeth Care',
+    seoTitle: 'Pediatric Dentist in Madurai | Milk Teeth Care Guide',
     seoDescription: 'Learn essential milk teeth care tips from a pediatric dentist in Madurai. Prevent cavities and build healthy dental habits.',
     category: 'Pediatric Dentistry',
     readTime: '4 min read',
