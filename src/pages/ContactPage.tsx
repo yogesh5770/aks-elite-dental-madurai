@@ -11,9 +11,8 @@ export const ContactPage: React.FC = () => {
     <div className="w-full bg-[#FAF8F5] min-h-screen">
       {/* 0. Page-Specific SEO Metadata (Rank #1 Keyword Mapped - Under 70 chars title & Under 150 chars description) */}
       <SEO
-        title="Contact AK’s Elite Dental | Dental Clinic in K.Pudur, Madurai"
-        description="Contact AK’s Elite Dental in K.Pudur, Madurai to enquire about appointments and dental treatments.
- View the clinic address, phone number and consultation hours."
+        title="Dental Clinic in K.Pudur Madurai | AK’s Elite Dental"
+        description="Contact AK’s Elite Dental, a dental clinic in K.Pudur Madurai, for appointments, treatments and expert dental care."
         canonical="https://www.aksdentalclinic.in/contact"
         ogImage="https://www.aksdentalclinic.in/og/contact-og.jpg"
       />

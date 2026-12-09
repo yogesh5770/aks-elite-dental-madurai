@@ -39,8 +39,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onOpenAppointment }) => {
       {/* 0. SEO Meta Tags */}
       <SEO
         title="Dental Health Blog & Oral Care Tips | AK’s Elite Dental"
-        description="Explore dental health articles from AK’s Elite Dental, covering braces, 
-clear aligners, root canal treatment, dental implants and children’s oral care."
+        description="Read dental care tips and expert insights from AK’s Elite Dental on braces, aligners, implants, root canals and children's oral health."
         canonical="https://www.aksdentalclinic.in/blog"
         ogImage="https://www.aksdentalclinic.in/og/blog-og.jpg"
       />

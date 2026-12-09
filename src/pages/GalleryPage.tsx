@@ -14,8 +14,7 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({ onOpenAppointment }) =
       {/* 0. Page-Specific SEO Metadata (Rank #1 Keyword Mapped - Under 70 chars title & Under 150 chars description) */}
       <SEO
         title="Dental Treatment Gallery in Madurai | AK’s Elite Dental"
-        description="View the AK’s Elite Dental clinic gallery in Madurai, including clinic images and
- treatment-result photographs. Contact the team to discuss suitable dental care."
+        description="Explore AK’s Elite Dental gallery in Madurai featuring clinic photos and treatment results. Discover our dental care services."
         canonical="https://www.aksdentalclinic.in/gallery"
         ogImage="https://www.aksdentalclinic.in/og/gallery-og.jpg"
       />

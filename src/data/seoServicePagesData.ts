@@ -55,7 +55,7 @@ export const SEO_SERVICE_PAGES: Record<string, SEOServicePageData> = {
       "braces for adults and children"
     ],
     "metaTitle": "Orthodontic Treatment in Madurai | Braces & Aligners",
-    "metaDescription": "Explore orthodontic treatment in Madurai, including metal, ceramic and self-ligating braces, clear aligners, Invisalign and growth modification options.",
+    "metaDescription": "Explore orthodontic treatment in Madurai, including metal braces, ceramic braces, clear aligners and Invisalign options.",
     "h1": "Orthodontics in Madurai",
     "badge": "Specialty Led by Dr. Khalidh Khan (MDS Orthodontics)",
     "ogImage": "https://www.aksdentalclinic.in/og/orthodontics-og.jpg",
@@ -147,8 +147,8 @@ export const SEO_SERVICE_PAGES: Record<string, SEOServicePageData> = {
       "tooth decay treatment",
       "simple tooth removal"
     ],
-    "metaTitle": "General Dentistry in Madurai | Cleaning, Fillings & Extraction",
-    "metaDescription": "General dentistry in Madurai for routine dental examinations, scaling and teeth cleaning, tooth-coloured fillings and tooth extraction when needed.",
+    "metaTitle": "General Dentistry in Madurai | AKS Dental",
+    "metaDescription": "Get general dentistry in Madurai, including dental check-ups, teeth cleaning, fillings and tooth extractions at AK’s Elite Dental.",
     "h1": "General Dentistry in Madurai",
     "badge": "Comprehensive Primary Care",
     "ogImage": "https://www.aksdentalclinic.in/og/general-dentistry-og.jpg",
@@ -240,7 +240,7 @@ export const SEO_SERVICE_PAGES: Record<string, SEOServicePageData> = {
       "tooth pain assessment"
     ],
     "metaTitle": "Root Canal Treatment in Madurai | RCT & Tooth Pain Care",
-    "metaDescription": "Learn about root canal treatment in Madurai for teeth with inflamed or infected pulp, including assessment, treatment steps and restoration after RCT.",
+    "metaDescription": "Get root canal treatment in Madurai for infected teeth, with expert assessment, RCT procedures and tooth restoration options.",
     "h1": "Endodontics in Madurai",
     "badge": "Specialist Pain-Free Nerve Care",
     "ogImage": "https://www.aksdentalclinic.in/og/endodontics-og.jpg",
@@ -334,7 +334,7 @@ export const SEO_SERVICE_PAGES: Record<string, SEOServicePageData> = {
       "crown and bridge treatment"
     ],
     "metaTitle": "Prosthodontics in Madurai | Implants, Crowns & Dentures",
-    "metaDescription": "Explore prosthodontic care in Madurai, including dental implants, full-mouth implant options, ceramic and zirconia crowns, bridges and dentures.",
+    "metaDescription": "Consult a prosthodontist in Madurai for dental implants, crowns, bridges and dentures, including full-mouth restoration options.",
     "h1": "Prosthodontics in Madurai",
     "badge": "Permanent Tooth Replacement",
     "ogImage": "https://www.aksdentalclinic.in/og/prosthodontics-og.jpg",
@@ -429,8 +429,8 @@ export const SEO_SERVICE_PAGES: Record<string, SEOServicePageData> = {
       "cosmetic dental treatment",
       "natural-looking smile"
     ],
-    "metaTitle": "Cosmetic Dentistry in Madurai | Veneers, Whitening & Smile Design",
-    "metaDescription": "Explore cosmetic dentistry in Madurai, including veneers, smile designing and teeth whitening, with treatment choices based on oral health and goals.",
+    "metaTitle": "Cosmetic Dentistry in Madurai | AKS Dental",
+    "metaDescription": "Explore cosmetic dentistry in Madurai, including teeth whitening, veneers and smile designing for a confident, brighter smile.",
     "h1": "Cosmetic Dentistry in Madurai",
     "badge": "Aesthetic Smile Makeovers",
     "ogImage": "https://www.aksdentalclinic.in/og/cosmetic-dentistry-og.jpg",
@@ -525,8 +525,8 @@ export const SEO_SERVICE_PAGES: Record<string, SEOServicePageData> = {
       "children's dental prevention",
       "early detection of dental problems"
     ],
-    "metaTitle": "Preventive Dentistry in Madurai | Check-ups, Fluoride & Sealants",
-    "metaDescription": "Preventive dentistry in Madurai with routine dental check-ups, fluoride application and dental sealants to help reduce the risk of common dental problems.",
+    "metaTitle": "Preventive Dentistry in Madurai | AKS Dental",
+    "metaDescription": "Get preventive dentistry in Madurai with routine check-ups, fluoride treatment and dental sealants to help protect your oral health.",
     "h1": "Preventive Dentistry in Madurai",
     "badge": "Proactive Health & Prevention",
     "ogImage": "https://www.aksdentalclinic.in/og/preventive-dentistry-og.jpg",
@@ -616,8 +616,8 @@ export const SEO_SERVICE_PAGES: Record<string, SEOServicePageData> = {
       "oral and facial surgery consultation",
       "post-operative care"
     ],
-    "metaTitle": "Oral & Maxillofacial Surgery in Madurai | Wisdom Teeth & Trauma",
-    "metaDescription": "Oral and maxillofacial surgery in Madurai for assessment of impacted wisdom teeth, wisdom tooth surgery and selected oral or facial trauma concerns.",
+    "metaTitle": "Oral & Maxillofacial Surgery in Madurai | AKS",
+    "metaDescription": "Get oral and maxillofacial surgery in Madurai for impacted wisdom teeth, surgical treatment and selected oral or facial conditions.",
     "h1": "Oral & Maxillofacial Surgery in Madurai",
     "badge": "Specialist Surgical Facility",
     "ogImage": "https://www.aksdentalclinic.in/og/oral-surgery-og.jpg",
@@ -713,7 +713,7 @@ export const SEO_SERVICE_PAGES: Record<string, SEOServicePageData> = {
       "preventive care for kids",
       "children's oral hygiene"
     ],
-    "metaTitle": "Pediatric Dentist in Madurai | Children's Dental Care & Fillings",
+    "metaTitle": "Pediatric Dentist in Madurai | AKS Dental",
     "metaDescription": "Children's dental care in Madurai, including dental check-ups, kids' teeth fillings and pulpotomy when clinically indicated.",
     "h1": "Pediatric Dentistry in Madurai",
     "badge": "Child-Friendly Dentistry",
@@ -811,7 +811,7 @@ export const SEO_SERVICE_PAGES: Record<string, SEOServicePageData> = {
       "periodontal maintenance"
     ],
     "metaTitle": "Gum Treatment in Madurai | Periodontics & Gum Surgery",
-    "metaDescription": "Periodontic care in Madurai for gum assessment, gum disease treatment, professional deep cleaning and gum surgery when clinically indicated.",
+    "metaDescription": "Get gum treatment in Madurai at AK’s Elite Dental, including gum disease care, deep cleaning and gum surgery when needed.",
     "h1": "Periodontics in Madurai",
     "badge": "Specialist Gum Care & Surgery",
     "ogImage": "https://www.aksdentalclinic.in/og/periodontics-og.jpg",
