@@ -38,6 +38,11 @@
       "source": "/services/preventive-dentistry",
       "destination": "/preventive-dentistry-madurai/",
       "permanent": true
+    },
+    {
+      "source": "/services/pediatric-dentistry",
+      "destination": "/pediatric-dentistry-madurai/",
+      "permanent": true
     }
   ],
   "rewrites": [
