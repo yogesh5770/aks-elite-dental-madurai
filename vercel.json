@@ -1,7 +1,45 @@
+
 {
   "framework": "vite",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/services/cosmetic-dentistry",
+      "destination": "/cosmetic-dentistry-madurai/",
+      "permanent": true
+    },
+    {
+      "source": "/services",
+      "destination": "/orthodontics-madurai/",
+      "permanent": true
+    },
+    {
+      "source": "/services/endodontics",
+      "destination": "/root-canal-treatment-madurai/",
+      "permanent": true
+    },
+    {
+      "source": "/services/prosthodontics",
+      "destination": "/prosthodontics-madurai/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/dental-implants-full-mouth-restoration-guide",
+      "destination": "/blog/full-mouth-dental-implants-madurai/",
+      "permanent": true
+    },
+    {
+      "source": "/services/orthodontics",
+      "destination": "/orthodontics-madurai/",
+      "permanent": true
+    },
+    {
+      "source": "/services/preventive-dentistry",
+      "destination": "/preventive-dentistry-madurai/",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/(.*)",
