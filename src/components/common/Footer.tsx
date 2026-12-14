@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { MapPin, Phone, Mail, Clock, Star, Navigation, MessageSquare, ExternalLink } from 'lucide-react';
+import { MapPin, Phone, Mail, Clock, Navigation, MessageSquare, ExternalLink } from 'lucide-react';
 import { CLINIC_DATA } from '../../data/clinicData';
 
 interface FooterProps {
@@ -40,12 +40,6 @@ export const Footer: React.FC<FooterProps> = ({ onOpenAppointment }) => {
             <p className="text-xs text-emerald-200/80 font-sans leading-relaxed">
               Madurai's specialized boutique clinic for clear aligners, aesthetic ceramic braces, painless single-visit root canals, and modern smile transformations led by Dr. Khalidh Khan.
             </p>
-
-            <div className="flex items-center gap-1.5 text-xs text-amber-400 font-semibold pt-1">
-              <Star className="w-4 h-4 fill-amber-400" />
-              <span className="text-white">4.9 ★</span>
-              <span className="text-emerald-300 font-normal">on Google Maps (105+ Reviews)</span>
-            </div>
           </div>
 
           {/* Col 2: Quick Links */}

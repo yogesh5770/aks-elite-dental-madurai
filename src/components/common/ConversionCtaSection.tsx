@@ -1,5 +1,5 @@
 import React from 'react';
-import { Calendar, Phone, MessageSquare, Star, ArrowRight } from 'lucide-react';
+import { Calendar, Phone, MessageSquare, Award, ArrowRight } from 'lucide-react';
 import { CLINIC_DATA } from '../../data/clinicData';
 
 interface ConversionCtaSectionProps {
@@ -18,8 +18,8 @@ export const ConversionCtaSection: React.FC<ConversionCtaSectionProps> = ({ onOp
           
           <div className="space-y-3 text-center lg:text-left max-w-2xl">
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-800 text-amber-300 text-xs font-semibold border border-emerald-700">
-              <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
-              <span>4.9 ★ RATED DENTAL CLINIC IN K.PUDUR, MADURAI</span>
+              <Award className="w-3.5 h-3.5 text-amber-400" />
+              <span>SPECIALIST DENTAL CLINIC IN K.PUDUR, MADURAI</span>
             </div>
 
             <h2 className="text-3xl sm:text-4xl font-bold font-display text-white">

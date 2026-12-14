@@ -29,6 +29,36 @@ const SERVICE_LOCATION_URL_MAP: Record<string, string> = {
   'pediatric-dentistry': '/pediatric-dentistry-madurai/',
 };
 
+function renderParagraphWithLinks(
+  text: string,
+  inlineLinks?: { phrase: string; to: string }[]
+): React.ReactNode {
+  if (!inlineLinks || inlineLinks.length === 0) return text;
+  let linked = false;
+  for (const { phrase, to } of inlineLinks) {
+    const idx = text.toLowerCase().indexOf(phrase.toLowerCase());
+    if (idx !== -1 && !linked) {
+      linked = true;
+      const before = text.slice(0, idx);
+      const match = text.slice(idx, idx + phrase.length);
+      const after = text.slice(idx + phrase.length);
+      return (
+        <>
+          {before}
+          <Link
+            to={to}
+            className="text-emerald-800 font-semibold underline decoration-emerald-600/50 underline-offset-2 hover:text-emerald-950"
+          >
+            {match}
+          </Link>
+          {after}
+        </>
+      );
+    }
+  }
+  return text;
+}
+
 interface BlogPostPageProps {
   onOpenAppointment?: (treatmentTitle?: string) => void;
 }
@@ -87,8 +117,23 @@ export const BlogPostPage: React.FC<BlogPostPageProps> = ({ onOpenAppointment })
           "url": "https://www.aksdentalclinic.in/"
         },
         "datePublished": "2026-11-01",
-        "dateModified": "2026-11-19"
-      }
+        "dateModified": "2026-12-14"
+      },
+      ...(post.faqs && post.faqs.length > 0
+        ? [
+            {
+              "@type": "FAQPage",
+              "mainEntity": post.faqs.map(faq => ({
+                "@type": "Question",
+                "name": faq.q,
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": faq.a
+                }
+              }))
+            }
+          ]
+        : [])
     ]
   };
 
@@ -170,10 +215,56 @@ export const BlogPostPage: React.FC<BlogPostPageProps> = ({ onOpenAppointment })
         <div className="prose prose-slate max-w-none text-slate-700 space-y-6 text-sm sm:text-base leading-relaxed">
           {post.content.map((paragraph, idx) => (
             <p key={idx} className="leading-relaxed">
-              {paragraph}
+              {renderParagraphWithLinks(paragraph, idx === 0 ? post.inlineLinks : undefined)}
             </p>
           ))}
         </div>
+
+        {/* Structured Subsections (when provided) */}
+        {post.sections && post.sections.length > 0 && (
+          <div className="mt-10 space-y-8">
+            {post.sections.map((section, sIdx) => (
+              <section key={sIdx} className="space-y-4">
+                <h2 className="text-xl sm:text-2xl font-bold font-serif text-emerald-950 leading-snug">
+                  {section.heading}
+                </h2>
+                <div className="space-y-4 text-slate-700 text-sm sm:text-base leading-relaxed">
+                  {section.paragraphs.map((para, pIdx) => (
+                    <p key={pIdx}>
+                      {renderParagraphWithLinks(
+                        para,
+                        sIdx === post.sections!.length - 1 && pIdx === section.paragraphs.length - 1
+                          ? post.inlineLinks
+                          : undefined
+                      )}
+                    </p>
+                  ))}
+                </div>
+              </section>
+            ))}
+          </div>
+        )}
+
+        {/* Frequently Asked Questions (when provided) */}
+        {post.faqs && post.faqs.length > 0 && (
+          <section className="mt-12 bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-5">
+            <h2 className="text-xl sm:text-2xl font-bold font-serif text-emerald-950">
+              Frequently Asked Questions
+            </h2>
+            <div className="divide-y divide-slate-100 space-y-4">
+              {post.faqs.map((faq, fIdx) => (
+                <div key={fIdx} className={fIdx > 0 ? 'pt-4' : ''}>
+                  <h3 className="text-sm sm:text-base font-bold text-slate-900 font-serif">
+                    {faq.q}
+                  </h3>
+                  <p className="mt-1.5 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                    {faq.a}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
 
         {/* Tags */}
         <div className="pt-8 mt-10 border-t border-slate-200 flex flex-wrap items-center gap-2">

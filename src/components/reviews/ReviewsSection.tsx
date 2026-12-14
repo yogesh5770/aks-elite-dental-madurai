@@ -29,28 +29,6 @@ export const ReviewsSection: React.FC = () => {
               Read real Google reviews from patients treated by Dr. Khalidh Khan at AKS Elite Dental Clinic in K.Pudur, Madurai.
             </p>
           </div>
-
-          {/* 4.9 ★ Rating Card */}
-          <div className="p-5 rounded-2xl bg-emerald-950 text-white shadow-xl flex items-center gap-4 shrink-0 border border-emerald-800">
-            <div className="text-center">
-              <div className="text-3xl font-black font-display text-amber-300">
-                4.9
-              </div>
-              <div className="flex items-center gap-0.5 text-amber-400 mt-0.5">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="w-3.5 h-3.5 fill-amber-400" />
-                ))}
-              </div>
-            </div>
-            <div className="border-l border-emerald-800 pl-4 space-y-0.5">
-              <span className="text-xs font-bold text-white block">
-                105+ Reviews
-              </span>
-              <span className="text-[11px] text-emerald-300 font-sans block">
-                Google Business Profile
-              </span>
-            </div>
-          </div>
         </div>
 
         {/* 4 Reviews Grid */}
@@ -112,7 +90,7 @@ export const ReviewsSection: React.FC = () => {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-sans font-semibold text-xs transition-colors cursor-pointer border border-slate-200"
           >
-            <span>View All 105+ Reviews on Google Maps</span>
+            <span>View Patient Reviews on Google Maps</span>
             <ExternalLink className="w-3.5 h-3.5 text-emerald-700" />
           </a>
         </div>

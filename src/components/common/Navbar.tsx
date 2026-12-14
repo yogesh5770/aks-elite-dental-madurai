@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Phone, Clock, Menu, X, Star, MessageSquare, Calendar, ChevronRight, ChevronDown, Award } from 'lucide-react';
+import { Phone, Clock, Menu, X, MessageSquare, Calendar, ChevronRight, ChevronDown, Award } from 'lucide-react';
 import { CLINIC_DATA } from '../../data/clinicData';
 
 interface NavbarProps {
@@ -131,15 +131,6 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenAppointment }) => {
                 className="w-3.5 h-3.5 sm:w-4 sm:h-4 object-contain filter drop-shadow-xs"
               />
               <span className="tracking-tight text-emerald-200 hidden min-[480px]:inline">AK'S ELITE</span>
-            </div>
-
-            <span className="hidden min-[480px]:inline text-emerald-800">|</span>
-
-            <div className="inline-flex items-center gap-1 px-2 sm:px-2.5 py-0.5 rounded-full bg-amber-400/10 text-amber-300 font-bold text-[10px] sm:text-[11px] border border-amber-400/20 whitespace-nowrap shrink-0">
-              <Star className="w-2.5 h-2.5 sm:w-3 sm:h-3 fill-amber-300 text-amber-300" />
-              <span className="hidden min-[420px]:inline">4.9 ★ RATED ON GOOGLE</span>
-              <span className="min-[420px]:hidden">4.9 ★ GOOGLE</span>
-              <span className="hidden sm:inline text-emerald-300/80 font-normal">({CLINIC_DATA.reviewCount}+ Reviews)</span>
             </div>
             
             <span className="hidden 2xl:inline text-emerald-800">|</span>
@@ -370,15 +361,6 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenAppointment }) => {
       {mobileMenuOpen && (
         <div className="xl:hidden bg-[#FAF8F5] border-b border-emerald-950/15 px-4 pt-3 pb-6 space-y-4 shadow-2xl">
           
-          {/* Quick Credentials Bar */}
-          <div className="bg-emerald-900/5 rounded-xl p-3 border border-emerald-900/10 flex items-center justify-between">
-            <div className="flex items-center gap-2">
-              <Star className="w-4 h-4 fill-amber-400 text-amber-400" />
-              <span className="text-xs font-bold text-emerald-950">4.9 ★ Rated on Google</span>
-            </div>
-            <span className="text-[11px] font-semibold text-emerald-800">105+ Verified Reviews</span>
-          </div>
-
           {/* Navigation Links with Speciality Accordion */}
           <nav className="flex flex-col divide-y divide-emerald-950/5">
             {/* 1. Home Link */}

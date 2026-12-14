@@ -31,8 +31,8 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenAppointment }) => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
             <div className="flex flex-col items-center justify-center p-2">
-              <span className="text-2xl sm:text-3xl font-extrabold text-amber-300 font-serif">4.9 ★</span>
-              <span className="text-xs sm:text-sm text-emerald-200/90 mt-1">105+ Verified Google Reviews</span>
+              <span className="text-2xl sm:text-3xl font-extrabold text-amber-300 font-serif">25,000+</span>
+              <span className="text-xs sm:text-sm text-emerald-200/90 mt-1">Patients Treated</span>
             </div>
             <div className="flex flex-col items-center justify-center p-2">
               <span className="text-2xl sm:text-3xl font-extrabold text-emerald-300 font-serif">MDS Specialist</span>

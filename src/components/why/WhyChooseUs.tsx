@@ -60,7 +60,7 @@ export const WhyChooseUs: React.FC = () => {
           </h2>
 
           <p className="text-sm sm:text-base text-slate-600 mt-3.5 font-sans max-w-2xl mx-auto leading-relaxed">
-            Rated 4.9 ★ on Google for gentle chairside care, sterile clinical environment, and predictable orthodontic results.
+            Trusted across Madurai for gentle chairside care, sterile clinical environment, and predictable orthodontic results.
           </p>
         </div>
 

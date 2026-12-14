@@ -150,6 +150,14 @@ const pages = [
     description: 'Learn essential milk teeth care tips from a pediatric dentist in Madurai. Prevent cavities and build healthy dental habits.',
     ogImage: 'https://www.aksdentalclinic.in/og/blog-og.jpg',
   },
+  {
+    targetFile: 'blog/do-braces-change-your-face-shape.html',
+    dirAlias: 'blog/do-braces-change-your-face-shape/index.html',
+    canonical: 'https://www.aksdentalclinic.in/blog/do-braces-change-your-face-shape/',
+    title: 'Do Braces Change Your Face Shape? | AKS Dental Clinic',
+    description: 'Learn how braces affect your lips, jawline and facial profile, and why results may vary from person to person.',
+    ogImage: 'https://www.aksdentalclinic.in/og/blog-og.jpg',
+  },
 ];
 
 for (const p of pages) {

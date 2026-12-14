@@ -69,8 +69,6 @@ export const CLINIC_DATA = {
   motto: "Precision Dentistry & Gentle Healthcare For All Generations",
   tagline: "Comprehensive Multi-Speciality Dental Clinic & Orthodontic Centre",
   subtitle: "Full-spectrum dental excellence in K.Pudur, Madurai: Single-Sitting Painless Rotary Root Canals, Permanent Dental Implants, 3D Clear Aligners & Braces, Ultrasonic Gum Therapy, Aesthetic Smile Makeovers, and Pediatric Dentistry.",
-  rating: 4.9,
-  reviewCount: 105,
 
   contact: {
     phonePrimary: "095387 23872",
@@ -94,9 +92,9 @@ export const CLINIC_DATA = {
 
   trustMetrics: [
     {
-      metric: "4.9 ★",
-      label: "Google Rating",
-      sub: "105+ Verified Patient Reviews"
+      metric: "25,000+ Patients",
+      label: "Trusted Care",
+      sub: "10,000+ Braces & 1,000+ Aligners"
     },
     {
       metric: "Single-Visit RCT",

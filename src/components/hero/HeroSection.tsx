@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import { 
   Calendar, 
   Phone, 
-  Star, 
   ShieldCheck, 
   ArrowRight, 
   Clock, 
@@ -74,9 +73,9 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenAppointment }) =
 
             {/* Main Headline */}
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-bold font-display text-[#0F382C] tracking-tight leading-[1.14]">
-              Specialist Orthodontics & Dental Clinic in <br />
+              Best Dental Clinic in Madurai –{' '}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-800 via-teal-700 to-amber-700">
-                K.Pudur, Madurai.
+                Specialist Orthodontics &amp; Dental Care in K.Pudur
               </span>
             </h1>
 
@@ -144,16 +143,6 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenAppointment }) =
 
             {/* Trust Proof Badges */}
             <div className="pt-2 flex flex-wrap items-center gap-y-2 gap-x-6 text-xs text-slate-600 font-sans">
-              <div className="flex items-center gap-1.5">
-                <div className="flex text-amber-500">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="w-3.5 h-3.5 fill-current" />
-                  ))}
-                </div>
-                <span className="font-bold text-slate-900">4.9 ★</span>
-                <span>(105+ Google Reviews)</span>
-              </div>
-
               <div className="flex items-center gap-1.5">
                 <ShieldCheck className="w-4 h-4 text-emerald-700" />
                 <span>Autoclave Class-B Sterilization</span>

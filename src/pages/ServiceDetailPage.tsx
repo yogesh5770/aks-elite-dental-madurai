@@ -12,7 +12,6 @@ import {
   ChevronDown, 
   HelpCircle,
   Award,
-  Star,
   Check,
   Tag,
   BookOpen,
@@ -173,11 +172,6 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
                 <div>
                   <span className="font-bold text-white block text-sm">Supervised by Dr. Khalidh Khan (BDS, MDS Orthodontics)</span>
                   <span className="text-emerald-300/80">K.Pudur, Madurai • RGUHS Alumni • 10,000+ Cases Treated</span>
-                </div>
-                <div className="flex items-center gap-1.5 text-amber-300 font-bold ml-auto pl-3 border-l border-emerald-800">
-                  <Star className="w-4 h-4 fill-amber-400 text-amber-400" />
-                  <span className="text-sm">4.9 ★</span>
-                  <span className="text-[10px] text-emerald-300/70 font-normal">(105+ Reviews)</span>
                 </div>
               </div>
 
@@ -353,7 +347,9 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
                 </div>
 
                 <div className="text-slate-700 text-sm sm:text-base leading-relaxed space-y-4 font-normal">
-                  <p>{sec.content}</p>
+                  {sec.content.split('\n\n').map((para, pIdx) => (
+                    <p key={pIdx}>{para}</p>
+                  ))}
                 </div>
 
                 {/* Sub-callouts for clinical depth */}
@@ -464,6 +460,29 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
                 })}
               </div>
             </section>
+
+            {seoData?.slug === 'orthodontics-madurai' && (
+              <div className="bg-emerald-950 text-white rounded-2xl p-6 sm:p-7 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-md">
+                <div>
+                  <span className="text-[10px] uppercase tracking-wider text-amber-400 font-bold block mb-1">
+                    Patient Education Guide
+                  </span>
+                  <h3 className="text-base sm:text-lg font-bold font-serif text-white">
+                    Do Braces Change Your Face Shape?
+                  </h3>
+                  <p className="text-xs sm:text-sm text-emerald-200/90 mt-1">
+                    Learn how orthodontic treatment can influence lip support, jawline profile, and facial balance.
+                  </p>
+                </div>
+                <Link
+                  to="/blog/do-braces-change-your-face-shape/"
+                  className="px-5 py-2.5 bg-amber-400 text-emerald-950 text-xs font-bold rounded-xl hover:bg-amber-300 transition-colors shrink-0 inline-flex items-center gap-1.5"
+                >
+                  <span>Read Full Guide</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+              </div>
+            )}
 
           </main>
 

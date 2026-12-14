@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { MapPin, Phone, Clock, Navigation, ChevronDown, ChevronUp, Star, HelpCircle, Sparkles } from 'lucide-react';
+import { MapPin, Phone, Clock, Navigation, ChevronDown, ChevronUp, HelpCircle, Sparkles } from 'lucide-react';
 import { CLINIC_DATA } from '../../data/clinicData';
 
 export const LocationSection: React.FC = () => {
@@ -145,8 +145,8 @@ export const LocationSection: React.FC = () => {
               {/* Floating Verified Badge */}
               <div className="absolute top-4 left-4 z-10 bg-white/95 backdrop-blur-md p-3.5 rounded-2xl shadow-lg border border-slate-200 text-left max-w-xs">
                 <div className="flex items-center gap-2 text-xs font-bold text-emerald-950 font-display">
-                  <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
-                  <span>AKS Elite Dental Clinic (4.9 ★)</span>
+                  <MapPin className="w-3.5 h-3.5 text-emerald-700" />
+                  <span>AKS Elite Dental Clinic</span>
                 </div>
                 <p className="text-[10px] text-slate-500 font-sans mt-0.5">
                   Surya Nagar Extn, K.Pudur, Madurai
