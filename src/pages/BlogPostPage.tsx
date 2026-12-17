@@ -16,6 +16,7 @@ import {
 import { SEO } from '../components/common/SEO';
 import { BLOG_POSTS_DATA, SERVICES_ARCHITECTURE_DATA } from '../data/servicesArchitectureData';
 import { CLINIC_DATA } from '../data/clinicData';
+import { renderParagraphWithLinks } from '../utils/inlineLinks';
 
 const SERVICE_LOCATION_URL_MAP: Record<string, string> = {
   'orthodontics': '/orthodontics-madurai/',
@@ -28,37 +29,6 @@ const SERVICE_LOCATION_URL_MAP: Record<string, string> = {
   'periodontics': '/periodontics-madurai/',
   'pediatric-dentistry': '/pediatric-dentistry-madurai/',
 };
-
-function renderParagraphWithLinks(
-  text: string,
-  inlineLinks?: { phrase: string; to: string }[],
-  usedPhrases?: Set<string>
-): React.ReactNode {
-  if (!inlineLinks || inlineLinks.length === 0) return text;
-  for (const { phrase, to } of inlineLinks) {
-    if (usedPhrases?.has(phrase.toLowerCase())) continue;
-    const idx = text.toLowerCase().indexOf(phrase.toLowerCase());
-    if (idx !== -1) {
-      usedPhrases?.add(phrase.toLowerCase());
-      const before = text.slice(0, idx);
-      const match = text.slice(idx, idx + phrase.length);
-      const after = text.slice(idx + phrase.length);
-      return (
-        <>
-          {before}
-          <Link
-            to={to}
-            className="text-emerald-800 font-semibold underline decoration-emerald-600/50 underline-offset-2 hover:text-emerald-950"
-          >
-            {match}
-          </Link>
-          {after}
-        </>
-      );
-    }
-  }
-  return text;
-}
 
 interface BlogPostPageProps {
   onOpenAppointment?: (treatmentTitle?: string) => void;

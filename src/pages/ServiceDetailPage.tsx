@@ -22,6 +22,12 @@ import { SEO } from '../components/common/SEO';
 import { getSEOServicePage, SEO_SERVICE_PAGES } from '../data/seoServicePagesData';
 import { SERVICES_ARCHITECTURE_DATA } from '../data/servicesArchitectureData';
 import { CLINIC_DATA } from '../data/clinicData';
+import { renderParagraphWithLinks, InlineLinkRule } from '../utils/inlineLinks';
+
+const ORTHO_SECTION_LINKS: Record<number, InlineLinkRule[]> = {
+  2: [{ phrase: 'metal braces', to: '/blog/are-teeth-braces-painful/' }],
+  3: [{ phrase: 'Clear aligners', to: '/blog/are-teeth-braces-painful/' }],
+};
 
 interface ServiceDetailPageProps {
   onOpenAppointment: (treatmentTitle?: string) => void;
@@ -347,9 +353,15 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
                 </div>
 
                 <div className="text-slate-700 text-sm sm:text-base leading-relaxed space-y-4 font-normal">
-                  {sec.content.split('\n\n').map((para, pIdx) => (
-                    <p key={pIdx}>{para}</p>
-                  ))}
+                  {(() => {
+                    const sectionLinks = seoData?.slug === 'orthodontics-madurai' ? ORTHO_SECTION_LINKS[idx] : undefined;
+                    const usedSectionPhrases = new Set<string>();
+                    return sec.content.split('\n\n').map((para, pIdx) => (
+                      <p key={pIdx}>
+                        {renderParagraphWithLinks(para, sectionLinks, usedSectionPhrases)}
+                      </p>
+                    ));
+                  })()}
                 </div>
 
                 {/* Sub-callouts for clinical depth */}
