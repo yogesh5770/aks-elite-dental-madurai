@@ -158,6 +158,14 @@ const pages = [
     description: 'Learn how braces affect your lips, jawline and facial profile, and why results may vary from person to person.',
     ogImage: 'https://www.aksdentalclinic.in/og/blog-og.jpg',
   },
+  {
+    targetFile: 'blog/are-teeth-braces-painful.html',
+    dirAlias: 'blog/are-teeth-braces-painful/index.html',
+    canonical: 'https://www.aksdentalclinic.in/blog/are-teeth-braces-painful/',
+    title: 'Are Teeth Braces Painful? What to Expect | AKS Dental',
+    description: 'Are braces painful? Learn what fitting and adjustments feel like, how to ease soreness, and how braces compare with Invisalign.',
+    ogImage: 'https://www.aksdentalclinic.in/og/blog-og.jpg',
+  },
 ];
 
 for (const p of pages) {

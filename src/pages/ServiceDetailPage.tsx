@@ -462,25 +462,48 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             </section>
 
             {seoData?.slug === 'orthodontics-madurai' && (
-              <div className="bg-emerald-950 text-white rounded-2xl p-6 sm:p-7 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-md">
-                <div>
-                  <span className="text-[10px] uppercase tracking-wider text-amber-400 font-bold block mb-1">
-                    Patient Education Guide
-                  </span>
-                  <h3 className="text-base sm:text-lg font-bold font-serif text-white">
-                    Do Braces Change Your Face Shape?
-                  </h3>
-                  <p className="text-xs sm:text-sm text-emerald-200/90 mt-1">
-                    Learn how orthodontic treatment can influence lip support, jawline profile, and facial balance.
-                  </p>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="bg-emerald-950 text-white rounded-2xl p-6 flex flex-col justify-between gap-4 shadow-md">
+                  <div>
+                    <span className="text-[10px] uppercase tracking-wider text-amber-400 font-bold block mb-1">
+                      Patient Education Guide
+                    </span>
+                    <h3 className="text-base sm:text-lg font-bold font-serif text-white">
+                      Do Braces Change Your Face Shape?
+                    </h3>
+                    <p className="text-xs sm:text-sm text-emerald-200/90 mt-1">
+                      Learn how orthodontic treatment can influence lip support, jawline profile, and facial balance.
+                    </p>
+                  </div>
+                  <Link
+                    to="/blog/do-braces-change-your-face-shape/"
+                    className="px-5 py-2.5 bg-amber-400 text-emerald-950 text-xs font-bold rounded-xl hover:bg-amber-300 transition-colors shrink-0 inline-flex items-center gap-1.5 w-fit"
+                  >
+                    <span>Read Full Guide</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </Link>
                 </div>
-                <Link
-                  to="/blog/do-braces-change-your-face-shape/"
-                  className="px-5 py-2.5 bg-amber-400 text-emerald-950 text-xs font-bold rounded-xl hover:bg-amber-300 transition-colors shrink-0 inline-flex items-center gap-1.5"
-                >
-                  <span>Read Full Guide</span>
-                  <ArrowRight className="w-3.5 h-3.5" />
-                </Link>
+
+                <div className="bg-emerald-950 text-white rounded-2xl p-6 flex flex-col justify-between gap-4 shadow-md">
+                  <div>
+                    <span className="text-[10px] uppercase tracking-wider text-amber-400 font-bold block mb-1">
+                      Patient Education Guide
+                    </span>
+                    <h3 className="text-base sm:text-lg font-bold font-serif text-white">
+                      Are Teeth Braces Painful?
+                    </h3>
+                    <p className="text-xs sm:text-sm text-emerald-200/90 mt-1">
+                      What fitting and adjustments feel like, how to ease soreness, and how braces compare with Invisalign.
+                    </p>
+                  </div>
+                  <Link
+                    to="/blog/are-teeth-braces-painful/"
+                    className="px-5 py-2.5 bg-amber-400 text-emerald-950 text-xs font-bold rounded-xl hover:bg-amber-300 transition-colors shrink-0 inline-flex items-center gap-1.5 w-fit"
+                  >
+                    <span>Read Full Guide</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </Link>
+                </div>
               </div>
             )}
 

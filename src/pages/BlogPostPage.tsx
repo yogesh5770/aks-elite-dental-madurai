@@ -31,14 +31,15 @@ const SERVICE_LOCATION_URL_MAP: Record<string, string> = {
 
 function renderParagraphWithLinks(
   text: string,
-  inlineLinks?: { phrase: string; to: string }[]
+  inlineLinks?: { phrase: string; to: string }[],
+  usedPhrases?: Set<string>
 ): React.ReactNode {
   if (!inlineLinks || inlineLinks.length === 0) return text;
-  let linked = false;
   for (const { phrase, to } of inlineLinks) {
+    if (usedPhrases?.has(phrase.toLowerCase())) continue;
     const idx = text.toLowerCase().indexOf(phrase.toLowerCase());
-    if (idx !== -1 && !linked) {
-      linked = true;
+    if (idx !== -1) {
+      usedPhrases?.add(phrase.toLowerCase());
       const before = text.slice(0, idx);
       const match = text.slice(idx, idx + phrase.length);
       const after = text.slice(idx + phrase.length);
@@ -73,6 +74,7 @@ export const BlogPostPage: React.FC<BlogPostPageProps> = ({ onOpenAppointment })
 
   const relatedService = SERVICES_ARCHITECTURE_DATA[post.relatedServiceSlug];
   const canonicalUrl = `https://www.aksdentalclinic.in/blog/${post.slug}${post.trailingSlash ? '/' : ''}`;
+  const usedInlinePhrases = new Set<string>();
 
   // Schema.org MedicalWebPage / BlogPosting
   const articleSchema = {
@@ -215,7 +217,7 @@ export const BlogPostPage: React.FC<BlogPostPageProps> = ({ onOpenAppointment })
         <div className="prose prose-slate max-w-none text-slate-700 space-y-6 text-sm sm:text-base leading-relaxed">
           {post.content.map((paragraph, idx) => (
             <p key={idx} className="leading-relaxed">
-              {renderParagraphWithLinks(paragraph, idx === 0 ? post.inlineLinks : undefined)}
+              {renderParagraphWithLinks(paragraph, post.inlineLinks, usedInlinePhrases)}
             </p>
           ))}
         </div>
@@ -231,15 +233,17 @@ export const BlogPostPage: React.FC<BlogPostPageProps> = ({ onOpenAppointment })
                 <div className="space-y-4 text-slate-700 text-sm sm:text-base leading-relaxed">
                   {section.paragraphs.map((para, pIdx) => (
                     <p key={pIdx}>
-                      {renderParagraphWithLinks(
-                        para,
-                        sIdx === post.sections!.length - 1 && pIdx === section.paragraphs.length - 1
-                          ? post.inlineLinks
-                          : undefined
-                      )}
+                      {renderParagraphWithLinks(para, post.inlineLinks, usedInlinePhrases)}
                     </p>
                   ))}
                 </div>
+                {section.bullets && section.bullets.length > 0 && (
+                  <ul className="space-y-2.5 pl-5 list-disc text-slate-700 text-sm sm:text-base leading-relaxed marker:text-emerald-700">
+                    {section.bullets.map((bullet, bIdx) => (
+                      <li key={bIdx}>{bullet}</li>
+                    ))}
+                  </ul>
+                )}
               </section>
             ))}
           </div>
