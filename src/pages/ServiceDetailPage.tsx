@@ -519,6 +519,29 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
               </div>
             )}
 
+            {seoData?.slug === 'preventive-dentistry-madurai' && (
+              <div className="bg-emerald-950 text-white rounded-2xl p-6 sm:p-7 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-md">
+                <div>
+                  <span className="text-[10px] uppercase tracking-wider text-amber-400 font-bold block mb-1">
+                    Patient Education Guide
+                  </span>
+                  <h3 className="text-base sm:text-lg font-bold font-serif text-white">
+                    How to Make Your Teeth and Gums Stronger: 7 Effective Ways
+                  </h3>
+                  <p className="text-xs sm:text-sm text-emerald-200/90 mt-1">
+                    Daily oral hygiene habits, tooth-friendly nutrition, and preventive dental care tips.
+                  </p>
+                </div>
+                <Link
+                  to="/blog/how-to-make-teeth-and-gums-stronger"
+                  className="px-5 py-2.5 bg-amber-400 text-emerald-950 text-xs font-bold rounded-xl hover:bg-amber-300 transition-colors shrink-0 inline-flex items-center gap-1.5"
+                >
+                  <span>Read Full Guide</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+              </div>
+            )}
+
           </main>
 
         </div>

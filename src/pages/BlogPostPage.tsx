@@ -214,6 +214,33 @@ export const BlogPostPage: React.FC<BlogPostPageProps> = ({ onOpenAppointment })
                     ))}
                   </ul>
                 )}
+                {section.afterBullets && section.afterBullets.length > 0 && (
+                  <div className="space-y-4 text-slate-700 text-sm sm:text-base leading-relaxed">
+                    {section.afterBullets.map((para, aIdx) => (
+                      <p key={aIdx}>
+                        {renderParagraphWithLinks(para, post.inlineLinks, usedInlinePhrases)}
+                      </p>
+                    ))}
+                  </div>
+                )}
+                {section.subSections && section.subSections.length > 0 && (
+                  <div className="space-y-5 pt-1">
+                    {section.subSections.map((sub, subIdx) => (
+                      <div key={subIdx} className="space-y-3">
+                        <h3 className="text-base sm:text-lg font-bold font-serif text-emerald-900">
+                          {sub.heading}
+                        </h3>
+                        <div className="space-y-3 text-slate-700 text-sm sm:text-base leading-relaxed">
+                          {sub.paragraphs.map((para, pIdx) => (
+                            <p key={pIdx}>
+                              {renderParagraphWithLinks(para, post.inlineLinks, usedInlinePhrases)}
+                            </p>
+                          ))}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                )}
               </section>
             ))}
           </div>

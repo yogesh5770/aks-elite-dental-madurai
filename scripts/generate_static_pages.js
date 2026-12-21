@@ -166,6 +166,13 @@ const pages = [
     description: 'Are braces painful? Learn what fitting and adjustments feel like, how to ease soreness, and how braces compare with Invisalign.',
     ogImage: 'https://www.aksdentalclinic.in/og/blog-og.jpg',
   },
+  {
+    targetFile: 'blog/how-to-make-teeth-and-gums-stronger.html',
+    canonical: 'https://www.aksdentalclinic.in/blog/how-to-make-teeth-and-gums-stronger',
+    title: 'How to Make Your Teeth and Gums Stronger: 7 Tips',
+    description: 'Discover 7 effective ways to make your teeth and gums stronger. Learn simple oral hygiene tips and preventive dental care at Madurai.',
+    ogImage: 'https://www.aksdentalclinic.in/og/blog-og.jpg',
+  },
 ];
 
 for (const p of pages) {

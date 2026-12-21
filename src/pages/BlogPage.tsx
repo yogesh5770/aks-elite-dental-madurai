@@ -1,30 +1,38 @@
-import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
-import { 
-  BookOpen, 
-  Clock, 
-  ArrowRight, 
-  Tag, 
-  Calendar, 
-  User, 
-  Sparkles, 
+import React, { useState, useEffect } from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
+import {
+  BookOpen,
+  Clock,
+  ArrowRight,
+  ChevronLeft,
+  ChevronRight,
+  Sparkles,
   Search,
-  CheckCircle2,
-  Phone
+  CheckCircle2
 } from 'lucide-react';
 import { SEO } from '../components/common/SEO';
-import { BLOG_POSTS_DATA, BlogPost } from '../data/servicesArchitectureData';
+import { BLOG_POSTS_DATA } from '../data/servicesArchitectureData';
 import { CLINIC_DATA } from '../data/clinicData';
+
+const POSTS_PER_PAGE = 6;
 
 interface BlogPageProps {
   onOpenAppointment?: (treatmentTitle?: string) => void;
 }
 
 export const BlogPage: React.FC<BlogPageProps> = ({ onOpenAppointment }) => {
+  const [searchParams, setSearchParams] = useSearchParams();
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
   const [searchQuery, setSearchQuery] = useState<string>('');
 
-  const categories = ['All', 'Orthodontics', 'Endodontics', 'Prosthodontics', 'Pediatric Dentistry'];
+  const categories = [
+    'All',
+    'Orthodontics',
+    'Endodontics',
+    'Prosthodontics',
+    'Pediatric Dentistry',
+    'Preventive Dentistry'
+  ];
 
   const filteredPosts = BLOG_POSTS_DATA.filter(post => {
     const matchesCategory = selectedCategory === 'All' || post.category === selectedCategory;
@@ -33,6 +41,33 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onOpenAppointment }) => {
                           post.tags.some(t => t.toLowerCase().includes(searchQuery.toLowerCase()));
     return matchesCategory && matchesSearch;
   });
+
+  const totalPages = Math.max(1, Math.ceil(filteredPosts.length / POSTS_PER_PAGE));
+  const rawPage = Number.parseInt(searchParams.get('page') || '1', 10);
+  const currentPage = Number.isNaN(rawPage) ? 1 : Math.min(Math.max(rawPage, 1), totalPages);
+  const startIndex = (currentPage - 1) * POSTS_PER_PAGE;
+  const paginatedPosts = filteredPosts.slice(startIndex, startIndex + POSTS_PER_PAGE);
+
+  const goToPage = (page: number) => {
+    const next = Math.min(Math.max(page, 1), totalPages);
+    if (next === 1) {
+      setSearchParams({});
+    } else {
+      setSearchParams({ page: String(next) });
+    }
+    const gridEl = document.getElementById('blog-articles-grid');
+    if (gridEl) {
+      gridEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    } else {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  };
+
+  useEffect(() => {
+    if (rawPage > totalPages && totalPages >= 1) {
+      setSearchParams(totalPages === 1 ? {} : { page: String(totalPages) }, { replace: true });
+    }
+  }, [rawPage, totalPages, setSearchParams]);
 
   return (
     <div className="w-full bg-[#FAF8F5] min-h-screen">
@@ -79,8 +114,11 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onOpenAppointment }) => {
             {categories.map(cat => (
               <button
                 key={cat}
-                onClick={() => setSelectedCategory(cat)}
-                className={`px-4 py-2 rounded-xl text-xs font-semibold transition-all ${
+                onClick={() => {
+                  setSelectedCategory(cat);
+                  if (searchParams.has('page')) setSearchParams({});
+                }}
+                className={`px-4 py-2 rounded-xl text-xs font-semibold transition-all cursor-pointer ${
                   selectedCategory === cat
                     ? 'bg-emerald-900 text-white shadow-md'
                     : 'bg-white text-slate-700 hover:bg-slate-100 border border-slate-200'
@@ -98,7 +136,10 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onOpenAppointment }) => {
               type="text"
               placeholder="Search topics, aligners, RCT..."
               value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
+              onChange={(e) => {
+                setSearchQuery(e.target.value);
+                if (searchParams.has('page')) setSearchParams({});
+              }}
               className="w-full pl-9 pr-4 py-2 text-xs rounded-xl border border-slate-200 bg-white text-slate-900 focus:outline-none focus:ring-2 focus:ring-emerald-700"
             />
           </div>
@@ -107,10 +148,11 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onOpenAppointment }) => {
       </section>
 
       {/* 3. Articles Grid */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
-        {filteredPosts.length > 0 ? (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
-            {filteredPosts.map((post) => (
+      <section id="blog-articles-grid" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 scroll-mt-24">
+        {paginatedPosts.length > 0 ? (
+          <>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
+              {paginatedPosts.map((post) => (
               <article 
                 key={post.slug}
                 className="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl transition-all p-7 flex flex-col justify-between group hover:-translate-y-1"
@@ -163,15 +205,86 @@ export const BlogPage: React.FC<BlogPageProps> = ({ onOpenAppointment }) => {
                 </div>
               </article>
             ))}
-          </div>
+            </div>
+
+            {/* Pagination Bar */}
+            {totalPages > 1 && (
+              <nav
+                aria-label="Blog pagination"
+                className="mt-12 flex flex-col items-center gap-3"
+              >
+                <div className="inline-flex items-center gap-1.5 sm:gap-2 bg-white px-3 py-2 sm:px-4 sm:py-2.5 rounded-full border border-slate-200 shadow-sm">
+                  <button
+                    type="button"
+                    onClick={() => goToPage(currentPage - 1)}
+                    disabled={currentPage === 1}
+                    aria-label="Previous page"
+                    className={`inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-semibold transition-all ${
+                      currentPage === 1
+                        ? 'text-slate-300 cursor-not-allowed'
+                        : 'text-slate-700 hover:bg-emerald-50 hover:text-emerald-900 cursor-pointer'
+                    }`}
+                  >
+                    <ChevronLeft className="w-3.5 h-3.5" />
+                    <span>Back</span>
+                  </button>
+
+                  <div className="flex items-center gap-1">
+                    {Array.from({ length: totalPages }, (_, idx) => idx + 1).map(pageNum => {
+                      const isActive = pageNum === currentPage;
+                      return (
+                        <button
+                          key={pageNum}
+                          type="button"
+                          onClick={() => goToPage(pageNum)}
+                          aria-label={`Page ${pageNum}`}
+                          aria-current={isActive ? 'page' : undefined}
+                          className={`w-8 h-8 rounded-full text-xs font-bold transition-all cursor-pointer flex items-center justify-center ${
+                            isActive
+                              ? 'bg-emerald-950 text-amber-300 shadow-sm'
+                              : 'bg-emerald-50/70 text-emerald-900 hover:bg-emerald-100'
+                          }`}
+                        >
+                          {pageNum}
+                        </button>
+                      );
+                    })}
+                  </div>
+
+                  <button
+                    type="button"
+                    onClick={() => goToPage(currentPage + 1)}
+                    disabled={currentPage === totalPages}
+                    aria-label="Next page"
+                    className={`inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-semibold transition-all ${
+                      currentPage === totalPages
+                        ? 'text-slate-300 cursor-not-allowed'
+                        : 'text-slate-700 hover:bg-emerald-50 hover:text-emerald-900 cursor-pointer'
+                    }`}
+                  >
+                    <span>Next</span>
+                    <ChevronRight className="w-3.5 h-3.5" />
+                  </button>
+                </div>
+
+                <span className="text-[11px] text-slate-500 font-sans">
+                  Showing {startIndex + 1}–{Math.min(startIndex + POSTS_PER_PAGE, filteredPosts.length)} of {filteredPosts.length} articles • Page {currentPage} of {totalPages}
+                </span>
+              </nav>
+            )}
+          </>
         ) : (
           <div className="text-center py-16 bg-white rounded-2xl border border-slate-200">
             <BookOpen className="w-12 h-12 text-slate-400 mx-auto mb-3" />
             <h3 className="text-base font-bold text-slate-800">No articles found</h3>
             <p className="text-xs text-slate-500 mt-1">Try searching with a different keyword or reset filters.</p>
             <button
-              onClick={() => { setSelectedCategory('All'); setSearchQuery(''); }}
-              className="mt-4 px-4 py-2 bg-emerald-900 text-white rounded-lg text-xs font-medium"
+              onClick={() => {
+                setSelectedCategory('All');
+                setSearchQuery('');
+                if (searchParams.has('page')) setSearchParams({});
+              }}
+              className="mt-4 px-4 py-2 bg-emerald-900 text-white rounded-lg text-xs font-medium cursor-pointer"
             >
               Reset Filters
             </button>
