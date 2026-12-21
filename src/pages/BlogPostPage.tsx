@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { useParams, Link, Navigate } from 'react-router-dom';
 import {
   Clock,
@@ -6,11 +6,8 @@ import {
   Calendar,
   User,
   CheckCircle2,
-  Share2,
+  ChevronDown,
   ArrowRight,
-  ShieldCheck,
-  Phone,
-  MessageSquare,
   Sparkles
 } from 'lucide-react';
 import { SEO } from '../components/common/SEO';
@@ -36,6 +33,12 @@ interface BlogPostPageProps {
 
 export const BlogPostPage: React.FC<BlogPostPageProps> = ({ onOpenAppointment }) => {
   const { slug } = useParams<{ slug: string }>();
+  const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
+
+  useEffect(() => {
+    setOpenFaqIndex(0);
+  }, [slug]);
+
   const post = BLOG_POSTS_DATA.find(p => p.slug === slug);
 
   if (!post) {
@@ -252,17 +255,38 @@ export const BlogPostPage: React.FC<BlogPostPageProps> = ({ onOpenAppointment })
             <h2 className="text-xl sm:text-2xl font-bold font-serif text-emerald-950">
               Frequently Asked Questions
             </h2>
-            <div className="divide-y divide-slate-100 space-y-4">
-              {post.faqs.map((faq, fIdx) => (
-                <div key={fIdx} className={fIdx > 0 ? 'pt-4' : ''}>
-                  <h3 className="text-sm sm:text-base font-bold text-slate-900 font-serif">
-                    {faq.q}
-                  </h3>
-                  <p className="mt-1.5 text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    {faq.a}
-                  </p>
-                </div>
-              ))}
+            <div className="space-y-3">
+              {post.faqs.map((faq, fIdx) => {
+                const isOpen = openFaqIndex === fIdx;
+                return (
+                  <div
+                    key={fIdx}
+                    className="border border-slate-200 rounded-xl overflow-hidden"
+                  >
+                    <button
+                      type="button"
+                      onClick={() => setOpenFaqIndex(isOpen ? null : fIdx)}
+                      aria-expanded={isOpen}
+                      className="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition-colors cursor-pointer"
+                    >
+                      <span className="text-sm sm:text-base font-bold text-slate-900 font-serif">
+                        {faq.q}
+                      </span>
+                      <ChevronDown
+                        className={`w-4 h-4 text-emerald-700 transition-transform duration-200 shrink-0 ${
+                          isOpen ? 'rotate-180' : ''
+                        }`}
+                      />
+                    </button>
+
+                    {isOpen && (
+                      <div className="px-4 sm:px-5 pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3 bg-slate-50/30">
+                        {faq.a}
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
             </div>
           </section>
         )}
